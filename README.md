@@ -21,4 +21,4 @@ Also: [KernRead](https://sprouts.fyi/kernread), a free, private Chrome extension
 - [Small business marketing basics](https://sprouts.fyi/guides/small-business-marketing-basics)
 - [The 70-20-10 rule for social media](https://sprouts.fyi/guides/70-20-10-social-media-rule)
 
-Contact: policies@sprouts.fyi
+Contact: gauravbatra@sprouts.fyi
