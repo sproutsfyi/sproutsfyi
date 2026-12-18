@@ -1,6 +1,6 @@
 # Sprouts
 
-**Free Claude skills, MCP tools and guides for growth marketing teams.** Sprouts (also known as Sprouts Media) is a growth marketing and AI lab based in Toronto, Ontario, Canada. Our tools show their working, and raw customer data stays on your computer.
+**Growth systems built for small but mighty teams.** Sprouts (also known as Sprouts Media) is an AI growth lab based in Toronto, Ontario, Canada. We build agentic marketing tools for small teams at high-velocity businesses: free Claude skills, MCP tools and guides for growth and performance marketing. Our tools show their working, and raw customer data stays on your computer.
 
 Website: [sprouts.fyi](https://sprouts.fyi)
 
